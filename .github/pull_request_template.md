@@ -1,0 +1,3 @@
+- [ ] README updated
+- [ ] VALIDATION.md entry added
+- [ ] Tests pass

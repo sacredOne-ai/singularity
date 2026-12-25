@@ -10,4 +10,6 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python -m pytest
-      - run: cargo test --workspace
+      - run: cmake -S exchange -B exchange/build -DSANITIZE=ON
+      - run: cmake --build exchange/build
+      - run: ctest --test-dir exchange/build --output-on-failure

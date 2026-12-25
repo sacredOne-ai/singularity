@@ -71,3 +71,21 @@ one is flagged as `demerger`; a strategy should not trade on that day's return.
 **EQ series only.** When NSE moves a stock to another series, such as BE, those days are missing.
 
 **Gaps are never filled**, and checks never change data.
+
+## Known problems
+
+Figures are for the build of 25 December 2026: 60 stocks, 1,240 sessions to 24 December 2026, 72,949 rows.
+
+- **Two stocks end early.** HDFC from 13 July 2023 and PEL from 23 September 2025. They are kept on purpose.
+- **Six demergers are not adjusted:** PEL, RELIANCE, STAR, QUESS, VEDL and TRIVENI. Dates are in
+  `actions.csv`. For STAR, QUESS and TRIVENI the fall appears about ten sessions after the ex-date,
+  when the stock returned to the EQ series.
+- **Rights issues are not adjusted.** IIFL, INVENTURE and M&MFIN each had one. The effect is about 3-4%.
+- **Long gaps outside the EQ series:** INVENTURE and HSCL in 2024, EMBDL in 2025-26. The first return after a
+  gap covers the whole gap, not one day.
+- **POLICYBZR fell 36% on 24 September 2026.** NSE lists no split, bonus or demerger, and Yahoo has
+  the same close, so it is kept as a real move. We have not looked up the reason.
+- **No earlier-year holiday calendar.** NSE's page covers only the current year. A weekday with no bhavcopy (404) is
+  taken as a holiday, and cross-checked against the dates the NIFTY 50 index traded.
+- **Yahoo disagrees by more than 1% on 470 of 71,271 closes.** Six are unexplained; see
+  [VALIDATION.md](../VALIDATION.md).

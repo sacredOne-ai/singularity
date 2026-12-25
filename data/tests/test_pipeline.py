@@ -142,6 +142,14 @@ def test_big_moves_separate_real_ones_from_adjusted_ones():
     assert missed["check"].tolist() == ["move_beyond_20pct"]
 
 
+def test_big_move_across_a_gap_says_so():
+    full = adjust(table([10] * 4, ticker="FULL", issuer="INE999A"), actions())
+    holed = adjust(table([100, 100, 100, 60]).drop([1, 2]), actions())
+    found = checks.big_moves(pd.concat([full, holed]), actions())
+    assert found["ticker"].tolist() == ["ABC"]
+    assert "since 2024-01-01, across a gap" in found["note"].iloc[0]
+
+
 def test_second_source_reports_a_wrong_factor():
     ours = pd.DataFrame({"date": [1, 2], "ticker": "ABC", "close": [50.0, 100.0]})
     theirs = pd.DataFrame({"date": [1, 2], "ticker": "ABC", "yahoo_close": [100.0, 100.1]})

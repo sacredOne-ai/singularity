@@ -1,0 +1,117 @@
+date,ticker,check,note
+2022-01-26,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-03-01,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-03-18,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-04-14,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-04-15,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-05-03,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-06-13,RBLBANK,move_beyond_20pct,"adjusted close moved -22.7%; no split, bonus or demerger found: treated as a real move; row kept"
+2022-06-30,IOC,raw_move_beyond_20pct,"raw -32.4%, adjusted +1.4%; bonus, factor 1.5 applied"
+2022-08-09,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-08-15,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-08-30,PEL,demerger,not adjusted: neither a split nor a bonus
+2022-08-30,PEL,move_beyond_20pct,"adjusted close moved -44.8%; demerger, factor 1; row kept"
+2022-08-31,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-10-05,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-10-26,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-11-08,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-12-21,SFL,raw_move_beyond_20pct,"raw -50.8%, adjusted -1.7%; bonus, factor 2 applied"
+2023-01-26,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-03-07,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-03-14,ASTRAL,raw_move_beyond_20pct,"raw -26.2%, adjusted -1.6%; bonus, factor 1.33333 applied"
+2023-03-30,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-04-04,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-04-07,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-04-14,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-05-01,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-05-09,EMBDL,move_beyond_20pct,"adjusted close moved -20.0%; no split, bonus or demerger found: treated as a real move; row kept"
+2023-06-29,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-07-13,HDFC,missing_days,"857 session(s) to 2026-12-24; no trades to the end of the data: delisted, merged or suspended; not filled"
+2023-07-20,RELIANCE,demerger,not adjusted: neither a split nor a bonus
+2023-08-15,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-09-19,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-10-02,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-10-24,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-11-12,*,not_a_weekday,NSE published a bhavcopy: special session; rows kept
+2023-11-14,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-11-27,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2023-12-11,INVENTURE,move_beyond_20pct,"adjusted close moved +20.0%; no split, bonus or demerger found: treated as a real move; row kept"
+2023-12-25,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-01-10,HSCL,missing_days,"64 session(s) to 2024-04-12; traded in series BE, not EQ; not filled"
+2024-01-11,INVENTURE,missing_days,"91 session(s) to 2024-05-24; traded in series BE, not EQ; not filled"
+2024-01-20,*,not_a_weekday,NSE published a bhavcopy: special session; rows kept
+2024-01-22,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-01-26,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-02-02,PAYTM,move_beyond_20pct,"adjusted close moved -20.0%; no split, bonus or demerger found: treated as a real move; row kept"
+2024-03-02,*,not_a_weekday,NSE published a bhavcopy: special session; rows kept
+2024-03-06,IIFL,move_beyond_20pct,"adjusted close moved -20.0%; no split, bonus or demerger found: treated as a real move; row kept"
+2024-03-08,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-03-25,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-03-29,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-04-11,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-04-17,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-04-22,HSCL,missing_days,"5 session(s) to 2024-04-26; traded in series BE, not EQ; not filled"
+2024-05-01,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-05-18,*,not_a_weekday,NSE published a bhavcopy: special session; rows kept
+2024-05-20,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-05-27,INVENTURE,move_beyond_20pct,"adjusted close moved -27.9% since 2024-01-10, across a gap; no split, bonus or demerger found: treated as a real move; row kept"
+2024-06-17,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-07-17,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-08-15,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-08-30,INVENTURE,move_beyond_20pct,"adjusted close moved -20.1%; no split, bonus or demerger found: treated as a real move; row kept"
+2024-09-20,PHOENIXLTD,raw_move_beyond_20pct,"raw -47.8%, adjusted +4.4%; bonus, factor 2 applied"
+2024-10-02,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-10-28,RELIANCE,raw_move_beyond_20pct,"raw -49.8%, adjusted +0.5%; bonus, factor 2 applied"
+2024-11-15,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-11-20,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2024-12-06,STAR,demerger,not adjusted: neither a split nor a bonus
+2024-12-06,STAR,missing_days,"10 session(s) to 2024-12-19; traded in series BE, not EQ; not filled"
+2024-12-20,STAR,move_beyond_20pct,"adjusted close moved -54.1% since 2024-12-05, across a gap; demerger, factor 1; row kept"
+2024-12-25,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-02-01,*,not_a_weekday,NSE published a bhavcopy: special session; rows kept
+2025-02-26,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-03-14,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-03-31,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-04-10,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-04-14,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-04-15,QUESS,demerger,not adjusted: neither a split nor a bonus
+2025-04-15,QUESS,missing_days,"10 session(s) to 2025-04-29; traded in series BE, not EQ; not filled"
+2025-04-18,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-04-30,QUESS,move_beyond_20pct,"adjusted close moved -45.3% since 2025-04-11, across a gap; demerger, factor 1; row kept"
+2025-05-01,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-05-07,NAUKRI,raw_move_beyond_20pct,"raw -80.2%, adjusted -0.9%; split, factor 5 applied"
+2025-08-15,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-08-27,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-09-23,PEL,missing_days,"311 session(s) to 2026-12-24; no trades to the end of the data: delisted, merged or suspended; not filled"
+2025-09-23,PIDILITIND,raw_move_beyond_20pct,"raw -51.0%, adjusted -2.0%; bonus, factor 2 applied"
+2025-10-02,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-10-22,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-10-31,FCL,raw_move_beyond_20pct,"raw -88.0%, adjusted +20.0%; bonus, factor 5 applied; split, factor 2 applied"
+2025-11-05,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2025-12-16,EMBDL,missing_days,"93 session(s) to 2026-05-05; traded in series BE, not EQ; not filled"
+2025-12-25,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-01-15,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-01-26,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-02-01,*,not_a_weekday,NSE published a bhavcopy: special session; rows kept
+2026-03-03,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-03-26,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-03-31,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-04-03,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-04-14,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-04-30,VEDL,demerger,not adjusted: neither a split nor a bonus
+2026-04-30,VEDL,move_beyond_20pct,"adjusted close moved -64.9%; demerger, factor 1; row kept"
+2026-05-01,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-05-28,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-06-26,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-07-22,TRIVENI,demerger,not adjusted: neither a split nor a bonus
+2026-07-22,TRIVENI,missing_days,"10 session(s) to 2026-08-04; traded in series BE, not EQ; not filled"
+2026-08-05,TRIVENI,move_beyond_20pct,"adjusted close moved -50.1% since 2026-07-21, across a gap; demerger, factor 1; row kept"
+2026-09-14,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-09-24,POLICYBZR,move_beyond_20pct,"adjusted close moved -36.0%; no split, bonus or demerger found: treated as a real move; row kept"
+2026-10-02,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-10-20,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-11-08,*,not_a_weekday,NSE published a bhavcopy: special session; rows kept
+2026-11-10,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-11-24,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2026-11-30,TECHM,raw_move_beyond_20pct,"raw -47.6%, adjusted +4.8%; bonus, factor 2 applied"
+2026-12-24,*,row_count,"72949 rows; 60 stocks x 1240 sessions = 74400; 98.0% present, see missing_days"

@@ -1,6 +1,8 @@
 # Validation log
 
-- [Week 1 five-day replay](./backtester/week1_lab/own_data/VALIDATION.md)
+- [Week 1, Guide 01: five-day replay](./backtester/week1_lab/own_data/VALIDATION.md)
+- [Week 1, Guide 02: order book](./exchange/week1_lab/VALIDATION.md)
+- Data pipeline: below
 
 ## Data pipeline
 

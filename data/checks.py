@@ -76,6 +76,7 @@ def big_moves(df, actions):
     df = df.assign(move=previous["close"].pct_change(fill_method=None),
                    raw_move=previous["raw_close"].pct_change(fill_method=None),
                    previous=previous["date"].shift())
+    days = pd.DatetimeIndex(df["date"].unique()).sort_values()
     events = {}
     for a in actions.itertuples():
         events.setdefault(a.issuer, []).append(a)
@@ -84,11 +85,13 @@ def big_moves(df, actions):
         return [a for a in events.get(r.issuer, []) if r.previous < a.ex_date <= r.date]
 
     def note(r):
-        text = f"adjusted close moved {r.move:+.1%}; "
+        since = ("" if days.get_loc(r.date) - days.get_loc(r.previous) == 1
+                 else f" since {r.previous:%Y-%m-%d}, across a gap")
+        text = f"adjusted close moved {r.move:+.1%}{since}; "
         found = during(r)
         if found:
             return text + "; ".join(f"{a.kind}, factor {a.factor:g}" for a in found) + "; row kept"
-        return text + "no split, bonus or demerger that day: treated as a real move; row kept"
+        return text + "no split, bonus or demerger found: treated as a real move; row kept"
 
     unexplained = flags(df[df["move"].abs() > BIG_MOVE], "move_beyond_20pct", note)
     # Adjustment worked: the raw price jumped and the adjusted one didn't.

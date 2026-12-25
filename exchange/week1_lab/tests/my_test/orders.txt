@@ -1,0 +1,7 @@
+L A S 101 5
+M B S 0 3
+L C S 100 2
+L D B 100 3
+L E B 101 1
+M F S 0 2
+L B S 99 1

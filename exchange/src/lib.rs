@@ -1,14 +1,4 @@
-pub fn add(left: u64, right: u64) -> u64 {
-    left + right
-}
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-
-    #[test]
-    fn it_works() {
-        let result = add(2, 2);
-        assert_eq!(result, 4);
-    }
-}
+//! The exchange. `book` holds the matching rules and does no input or output;
+//! `text` reads and writes the Week 1 practice format.
+pub mod book;
+pub mod text;

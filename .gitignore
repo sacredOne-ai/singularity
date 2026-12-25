@@ -9,3 +9,4 @@ data/raw/
 data/clean/prices.csv
 # compiled Week 1 lab programs
 backtester/week1_lab/**/demo
+exchange/week1_lab/**/actual.txt

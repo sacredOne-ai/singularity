@@ -1,0 +1,17 @@
+{
+  "built_on": "2026-12-25",
+  "first_date": "2021-12-27",
+  "last_date": "2026-12-24",
+  "stocks": 60,
+  "sessions": 1240,
+  "rows": 72949,
+  "flags": {
+    "demerger": 6,
+    "missing_days": 9,
+    "move_beyond_20pct": 13,
+    "not_a_weekday": 7,
+    "raw_move_beyond_20pct": 9,
+    "row_count": 1,
+    "weekday_without_session": 71
+  }
+}

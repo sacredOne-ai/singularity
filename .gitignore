@@ -4,3 +4,8 @@ __pycache__/
 .env
 target/
 data/raw/
+.pytest_cache/
+# rebuilt from prices.parquet with: python data/pipeline.py export
+data/clean/prices.csv
+# compiled Week 1 lab programs
+backtester/week1_lab/**/demo

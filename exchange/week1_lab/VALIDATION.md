@@ -2,7 +2,7 @@
 
 Validator: [name, not the owner] | Date: [date] | Commit: [ID]
 
-Language and version: Rust [`rustc --version`] | Run command: `cargo run -q -p exchange --bin book`
+Language and version: C++17 [`g++ --version`] | Build and run commands: see [README.md](./README.md)
 
 Write your prediction BEFORE you run each case. Work from `orders.txt` and `DESIGN.md`, and don't
 open `expected.txt` until you have.

@@ -82,7 +82,7 @@ from C at ₹101. C still waits with 2 at ₹101, first in line. A, at ₹102, i
 ## What Week 2 has to add
 
 - JSON messages over TCP (Contract 2): `new_order` and `cancel` in; `ack`, `fill` and `book_update`
-  out. The matching code in `src/book.rs` does no input or output, so it can stay as it is, and these
+  out. The matching code in `src/book.cpp` does no input or output, so it can stay as it is, and these
   tests keep running on it.
 - One bad message must be rejected on its own, not stop the program.
 - Prices in ticks, the smallest price step, held as whole numbers. ₹101.05 is not a whole rupee.

@@ -2,11 +2,11 @@
 __pycache__/
 .ipynb_checkpoints/
 .env
+# target/ is left over from when the exchange was in Rust
 target/
+exchange/build/
 data/raw/
 .pytest_cache/
 # rebuilt from prices.parquet with: python data/pipeline.py export
 data/clean/prices.csv
-# compiled Week 1 lab programs
-backtester/week1_lab/**/demo
 exchange/week1_lab/**/actual.txt

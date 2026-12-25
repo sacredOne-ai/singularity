@@ -3,7 +3,7 @@
 - **Owner:** Pavitra Kalola | **Validator:** [a different teammate]
 - **Input:** `lab_prices.csv`: RELIANCE, 3, 4, 5, 6 and 7 January 2022. Raw (unadjusted) open and
   close from the NSE daily bhavcopies, written by `make_prices.py`. No split or bonus that week.
-- **Run:** Rust 1.70 or newer. In this folder: `rustc run.rs -o demo`, then `./demo > actual.txt`
+- **Run:** Python 3.10 or newer, no packages. In this folder: `python run.py > actual.txt`
 - **Rule:** buy 10 shares at the open on day 2, sell all 10 at the open on day 4
 - **Starting cash:** ₹30,000 | **Fee:** 0.1% of each buy and each sale
 - **Output:** date, trade, shares, fee, cash, equity, simple %, log %

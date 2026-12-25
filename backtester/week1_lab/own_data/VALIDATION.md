@@ -2,7 +2,7 @@
 
 Validator: [name] | Date: [date] | Commit: [ID]
 
-Command: `rustc run.rs -o demo && ./demo > actual.txt && diff actual.txt expected.txt`, in `../practice`
+Command: `python run.py > actual.txt && diff actual.txt expected.txt`, in `../practice`
 
 Change one thing at a time, then undo it with `git restore .` in that folder.
 Expected values are from section 7 of the guide. Work each one out yourself before running.
@@ -10,7 +10,7 @@ Expected values are from section 7 of the guide. Work each one out yourself befo
 | Test | What I changed | Expected (worked out before running) | Got | Pass/Fail |
 |------|----------------|--------------------------------------|-----|-----------|
 | 0 | Nothing | Matches expected.txt | | |
-| A | Fee rate to 0 (`FEE_RATE` in `run.rs`) | Final equity 1040.00 | | |
+| A | Fee rate to 0 (`FEE_RATE` in `run.py`) | Final equity 1040.00 | | |
 | B | All prices to 100 | Final equity 999.00 | | |
 | C | Last open 110 to 90 | Days 1-4 unchanged; final equity 939.04 | | |
 | D | Day 3 close to 0 | Stops: "Bad price on 2026-01-07" | | |
@@ -21,7 +21,7 @@ Expected values are from section 7 of the guide. Work each one out yourself befo
 Problems found and how they were fixed:
 
 - Bug E: the practice loop counts rows, so a repeated date sells a day early. Fixed in
-  `own_data/run.rs`, which checks all dates before trading. The practice copy keeps the bug for test E.
+  `own_data/run.py`, which checks all dates before trading. The practice copy keeps the bug for test E.
 
 Not checked yet:
 

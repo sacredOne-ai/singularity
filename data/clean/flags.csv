@@ -1,0 +1,8 @@
+date,ticker,check,note
+2022-01-26,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-03-01,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-03-18,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-04-14,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-04-15,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-05-03,*,weekday_without_session,NSE has no bhavcopy (404): taken as a holiday; nothing filled
+2022-06-03,*,row_count,"6540 rows; 60 stocks x 109 sessions = 6540; 100.0% present, see missing_days"

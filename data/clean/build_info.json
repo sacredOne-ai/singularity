@@ -1,0 +1,12 @@
+{
+  "built_on": "2026-12-25",
+  "first_date": "2021-12-27",
+  "last_date": "2022-06-03",
+  "stocks": 60,
+  "sessions": 109,
+  "rows": 6540,
+  "flags": {
+    "row_count": 1,
+    "weekday_without_session": 6
+  }
+}

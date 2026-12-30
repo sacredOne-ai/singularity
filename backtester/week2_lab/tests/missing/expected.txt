@@ -1,0 +1,1 @@
+Nonzero exit. Ignore partial output.

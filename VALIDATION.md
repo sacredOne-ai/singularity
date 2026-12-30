@@ -2,6 +2,7 @@
 
 - [Week 1, Guide 01: five-day replay](./backtester/week1_lab/own_data/VALIDATION.md)
 - [Week 1, Guide 02: order book](./exchange/week1_lab/VALIDATION.md)
+- [Week 2, Guide 01: multi-stock backtester](./backtester/week2_lab/VALIDATION.md)
 - Data pipeline: below
 
 ## Data pipeline

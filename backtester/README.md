@@ -2,7 +2,12 @@
 
 Written in Python, like the data pipeline and research it works with.
 
-- [`week1_lab/practice`](./week1_lab/practice): the five-day loop from Week 1, Guide 01, on the guide's made-up prices
-- [`week1_lab/own_data`](./week1_lab/own_data): the same loop on five real days of RELIANCE. This is the hand-in.
+| | |
+|---|---|
+| [`engine.py`](./engine.py) | The daily backtester: many stocks, one account |
+| [`replay.py`](./replay.py) | Runs it on two files and prints the ledger |
+| [`real_data.py`](./real_data.py) | Runs two strategies on our own 60 stocks |
+| [`week2_lab/`](./week2_lab) | Week 2, Guide 01 hand-in: strategies, worksheet, design, tests and validation log |
+| [`week1_lab/`](./week1_lab) | Week 1, Guide 01: the five-day loop, on practice prices and on five real days |
 
-`python -m pytest backtester/tests`, from the repo root, runs the guide's tests A to E on both programs.
+`python -m pytest backtester/tests`, from the repo root, runs all the checks.

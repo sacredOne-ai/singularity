@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Two strategies behind Contract 1: read prices.csv, write weights.csv.
+
+    ./strategy --data prices.csv --out weights.csv [--mode hold|cross]
+
+hold    buy every stock on the first evening, then never decide again
+cross   hold a stock only while its short average close is above its long one
+
+Each stock has a fixed slot: 80% of the account split evenly. Slots not in use stay in
+cash. A decision is written only when the set of stocks to hold changes.
+"""
+import argparse
+import csv
+from collections import defaultdict
+from decimal import Decimal, InvalidOperation
+
+INVESTED = 0.8
+
+
+def read_close(row):
+    """Decimal, not float: 0.1 + 0.2 must equal 0.3 for a tie to count as a tie."""
+    try:
+        close = Decimal(row["close"])
+    except (TypeError, InvalidOperation):
+        close = Decimal(0)
+    if not (close.is_finite() and close > 0):
+        raise SystemExit(f"Error: bad close on {row['date']} for {row['ticker']}")
+    return close
+
+
+def read_closes(path):
+    days = defaultdict(dict)
+    with open(path, newline="", encoding="utf-8-sig") as file:
+        for row in csv.DictReader(file):
+            if row["ticker"] in days[row["date"]]:
+                raise SystemExit(f"Error: duplicate row {row['date']} {row['ticker']}")
+            days[row["date"]][row["ticker"]] = read_close(row)
+    return days
+
+
+def hold(days):
+    """Yield (date, stocks to hold) once: everything with a price on the first day."""
+    first = min(days)
+    yield first, set(days[first])
+
+
+def cross(days, short, long):
+    """Yield (date, stocks to hold) every evening, using closes up to that evening only."""
+    history = defaultdict(list)
+    for day in sorted(days):
+        # No price today: no signal, and the averages start again when it returns.
+        for ticker in set(history) - set(days[day]):
+            del history[ticker]
+        chosen = set()
+        for ticker, close in days[day].items():
+            closes = history[ticker]
+            closes.append(close)
+            del closes[:-long]
+            # The same as comparing the two averages, but without rounding a division.
+            if len(closes) == long and sum(closes[-short:]) * long > sum(closes) * short:
+                chosen.add(ticker)
+        yield day, chosen
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--data", required=True)
+    parser.add_argument("--out", required=True)
+    parser.add_argument("--mode", choices=["hold", "cross"], default="hold")
+    parser.add_argument("--short", type=int, default=2, help="days in the short average")
+    parser.add_argument("--long", type=int, default=3, help="days in the long average")
+    args = parser.parse_args()
+    if not 0 < args.short < args.long:
+        parser.error("--short must be above 0 and below --long")
+
+    days = read_closes(args.data)
+    if not days:
+        raise SystemExit(f"Error: no rows in {args.data}")
+    tickers = sorted({ticker for rows in days.values() for ticker in rows})
+    slot = INVESTED / len(tickers)
+    evenings = hold(days) if args.mode == "hold" else cross(days, args.short, args.long)
+
+    holding = set()
+    with open(args.out, "w", newline="", encoding="utf-8") as file:
+        out = csv.writer(file, lineterminator="\n")
+        out.writerow(["date", "ticker", "target_weight"])
+        for day, chosen in evenings:
+            if chosen != holding:
+                out.writerows([day, t, slot if t in chosen else 0] for t in tickers)
+                holding = chosen
+
+
+if __name__ == "__main__":
+    main()

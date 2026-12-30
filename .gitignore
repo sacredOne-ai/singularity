@@ -10,3 +10,5 @@ data/raw/
 # rebuilt from prices.parquet with: python data/pipeline.py export
 data/clean/prices.csv
 exchange/week1_lab/**/actual.txt
+# written by python backtester/real_data.py
+backtester/real_data/
